@@ -1,1 +1,4 @@
-Welcome to the ToyProject_3_Team2 wiki!
+| [<img src="https://avatars.githubusercontent.com/u/93127663?v=4" width="150" height="150"/>](https://github.com/red-dev-Mark) | [<img src="https://avatars.githubusercontent.com/u/170381378?v=4" width="150" height="150"/>](https://github.com/miniseung) | [<img src="https://avatars.githubusercontent.com/u/86473590?v=4" width="150" height="150"/>](https://github.com/unanbb) | [<img src="https://avatars.githubusercontent.com/u/170402797?v=4" width="150" height="150"/>](https://github.com/dyeongg) | [<img src="https://avatars.githubusercontent.com/u/27764950?s=400&u=07e0fe49d204a77b0814e7f126cda53b6fc97fd1&v=4" width="150" height="150"/>](https://github.com/clara-shin) |
+| :------: | :------: | :------: | :------: | :------: |
+| 권혁준 | 김승민 | 이윤환 | 임효정 | 신혜진 |
+| [@red-dev-Mark](https://github.com/red-dev-Mark) | [@miniseung](https://github.com/miniseung) | [@unanbb](https://github.com/unanbb) | [@dyeongg](https://github.com/dyeongg) | [@clara-shin](https://github.com/clara-shin) |
